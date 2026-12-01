@@ -13,7 +13,7 @@ taalknop rechtsboven.
 | Aan'm de App (Aan'm de Podcast) | iOS · Android | `id6785004671` | `nl.aanmdepodcast.aanm_fan_app` |
 | GardenAlerts | iOS · Android | `id6762011265` | `com.maartendoek.garden_alerts` |
 | FF Soundboard (FunFair Soundboard) | iOS · Android | `id6760431806` | `com.maartendoek.flutter_ffsoundboard` |
-| TrainingsBuddy (Training in Beeld) | iOS · Android | binnenkort | binnenkort |
+| TrainingsBuddy (Training in Beeld) | iOS · Android | `id6829956215` | `nl.maartendoek.trainingsbuddy` |
 
 ## Structuur
 
