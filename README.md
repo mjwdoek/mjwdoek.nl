@@ -14,6 +14,7 @@ taalknop rechtsboven.
 | GardenAlerts | iOS · Android | `id6762011265` | `com.maartendoek.garden_alerts` |
 | FF Soundboard (FunFair Soundboard) | iOS · Android | `id6760431806` | `com.maartendoek.flutter_ffsoundboard` |
 | TrainingsBuddy (Training in Beeld) | iOS · Android | `id6829956215` | `nl.maartendoek.trainingsbuddy` |
+| Schermtijd Multi | iOS · Android | `id6849999527` | `nl.mjwdoek.schermtijd_multi` |
 
 ## Structuur
 
@@ -29,6 +30,8 @@ taalknop rechtsboven.
 /trainingsbuddy/               App-landing — TrainingsBuddy
 /trainingsbuddy/privacy/       Privacybeleid (eigen stijl)
 /trainingsbuddy/voorwaarden/   Gebruiksvoorwaarden (eigen stijl)
+/schermtijdmulti/             App-landing — Schermtijd Multi
+/schermtijdmulti/privacy/     Privacybeleid (eigen stijl)
 /homepage/                     Redirect naar / (oude Google Sites-URL)
 /404.html                      Nette 404
 /assets/site.css               Gedeeld ontwerp voor hub + app-landingen

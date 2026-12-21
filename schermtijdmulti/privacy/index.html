@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Schermtijd Multi — Privacybeleid</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Nunito', sans-serif;
+      font-size: 14px;
+      line-height: 1.7;
+      color: #1A1C2E;
+      background: #F4F5FA;
+    }
+
+    header {
+      background: linear-gradient(135deg, #283593 0%, #3949AB 60%, #5C6BC0 100%);
+      color: #ffffff;
+      padding: 32px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      margin-bottom: 4px;
+    }
+
+    header p {
+      font-size: 14px;
+      opacity: 0.9;
+    }
+
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 32px 24px 48px;
+    }
+
+    .intro {
+      margin-bottom: 32px;
+      color: #5B5F7A;
+      font-size: 14px;
+    }
+
+    section {
+      margin-bottom: 10px;
+      border-radius: 14px;
+      overflow: hidden;
+    }
+
+    section:nth-child(odd) {
+      background-color: #FFFFFF;
+    }
+
+    section:nth-child(even) {
+      background-color: #E8EAF6;
+    }
+
+    .section-inner {
+      padding: 24px 28px;
+    }
+
+    h2 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #283593;
+      margin-bottom: 12px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid #FFCA28;
+    }
+
+    p {
+      margin-bottom: 10px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 6px;
+    }
+
+    ul li {
+      margin-bottom: 6px;
+    }
+
+    ul li:last-child {
+      margin-bottom: 0;
+    }
+
+    .label {
+      font-weight: 600;
+      color: #1A1C2E;
+    }
+
+    a {
+      color: #3949AB;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      background-color: #E8EAF6;
+      color: #5B5F7A;
+      text-align: center;
+      padding: 20px 24px;
+      font-size: 12px;
+      border-top: 1px solid #C5CAE9;
+    }
+
+    /* Taal & terug-navigatie */
+    .topbar {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 16px 24px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .backlink {
+      font-size: 12px;
+      color: #5B5F7A;
+    }
+    .backlink:hover { color: #3949AB; text-decoration: none; }
+    .langbar {
+      display: inline-flex;
+      border: 1px solid #C5CAE9;
+      border-radius: 99px;
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+    .langbar button {
+      font-family: 'Nunito', sans-serif;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      color: #3949AB;
+      background: transparent;
+      border: 0;
+      padding: 5px 13px;
+      cursor: pointer;
+    }
+    .langbar button[aria-pressed="true"] {
+      color: #ffffff;
+      background: #3949AB;
+    }
+    [data-lang] { display: none; }
+    html[lang="nl"] [data-lang="nl"],
+    html[lang="en"] [data-lang="en"] { display: revert; }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 22px;
+      }
+
+      main {
+        padding: 24px 16px 40px;
+      }
+
+      .section-inner {
+        padding: 20px 16px;
+      }
+      .topbar { padding: 14px 16px 0; }
+    }
+  </style>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+</head>
+<body>
+
+  <div class="topbar">
+    <a class="backlink" href="/schermtijdmulti/">&larr; <span data-lang="nl">Terug naar de app</span><span data-lang="en">Back to the app</span></a>
+    <div class="langbar" role="group" aria-label="Taal / Language">
+      <button type="button" data-set-lang="nl" aria-pressed="true">NL</button>
+      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
+    </div>
+  </div>
+
+  <header>
+    <h1>Schermtijd Multi</h1>
+    <p><span data-lang="nl">Privacybeleid</span><span data-lang="en">Privacy Policy</span></p>
+  </header>
+
+  <!-- ================= NL ================= -->
+  <main data-lang="nl">
+
+    <p class="intro">
+      Schermtijd Multi is een app voor ouders. Je ziet er per dag de totale schermtijd van je kind in, opgeteld over
+      meerdere apparaten (Android-tablet, iPhone en Nintendo Switch). Daarvoor slaat de app een beperkt aantal gegevens
+      op. In dit beleid leggen wij uit welke gegevens dat zijn, hoe wij ze gebruiken en hoe wij ze beveiligen.
+    </p>
+
+    <section>
+      <div class="section-inner">
+        <h2>Welke gegevens verzamelen wij?</h2>
+        <ul>
+          <li>
+            <span class="label">Je inloggegevens</span> — je e-mailadres (en bij inloggen met Google of Apple de
+            gegevens die die dienst doorgeeft, zoals je naam). Inloggen loopt via Firebase Authentication; je
+            wachtwoord zien wij nooit.
+          </li>
+          <li>
+            <span class="label">Gevolgde accounts</span> — per kind dat je volgt: een naam, een e-mailadres als
+            herkenning, de daglimiet en de tijdzone.
+          </li>
+          <li>
+            <span class="label">Gekoppelde apparaten</span> — soort apparaat (tablet, iPhone, Switch), de naam die je
+            het apparaat geeft, de status en wanneer het voor het laatst iets doorgaf.
+          </li>
+          <li>
+            <span class="label">Schermtijd</span> — per dag het aantal minuten per apparaat en het totaal. Er worden
+            <strong>geen app-namen, websites, berichten of andere inhoud</strong> opgeslagen.
+          </li>
+          <li>
+            <span class="label">Android-tablet</span> — met de toestemming <em>Gebruikstoegang</em> leest de app op
+            het apparaat zelf hoe lang het scherm in gebruik was. Alleen het totaal aantal minuten wordt verstuurd;
+            welke apps gebruikt zijn blijft op het apparaat.
+          </li>
+          <li>
+            <span class="label">iPhone</span> — de app gebruikt Apple's Schermtijd-functies (Family Controls). Apple
+            geeft alleen door wanneer een bepaalde hoeveelheid schermtijd is bereikt; daaruit berekent de app het
+            aantal minuten. Wij krijgen geen inzicht in apps of activiteiten op de iPhone.
+          </li>
+          <li>
+            <span class="label">Nintendo Switch</span> — je logt zelf in op de inlogpagina van Nintendo. Wij bewaren
+            alleen de sessiesleutel die Nintendo daarna afgeeft, om de dagelijkse speeltijd van de Switch op te halen
+            via Nintendo's ouderlijk-toezichtdienst. Je Nintendo-wachtwoord zien wij nooit. De sessiesleutel staat
+            alleen op de server en wordt verwijderd zodra er geen Switch meer aan gekoppeld is.
+          </li>
+          <li>
+            <span class="label">Koppelcodes</span> — om een apparaat te koppelen maakt de app een code van 6 tekens
+            die 15 minuten geldig is. Het apparaat krijgt daarna een eigen geheim, dat wij alleen versleuteld
+            (gehasht) bewaren.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Hoe gebruiken wij je gegevens?</h2>
+        <ul>
+          <li>Inloggen en accountbeheer</li>
+          <li>Ophalen en optellen van de schermtijd van de gekoppelde apparaten</li>
+          <li>Tonen van het dagtotaal en de voortgang ten opzichte van de daglimiet</li>
+        </ul>
+        <p style="margin-top: 12px;">
+          Je gegevens worden uitsluitend gebruikt voor de werking van de app. De app bevat <strong>geen advertenties,
+          geen analyse- of trackingdiensten</strong>, en er vindt geen profilering of geautomatiseerde besluitvorming
+          plaats.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Kinderen</h2>
+        <p>
+          De app is bedoeld voor ouders en verzorgers. De gegevens gaan over het schermgebruik van een kind, maar
+          worden alleen vastgelegd op apparaten die de ouder zelf koppelt, en zijn alleen zichtbaar voor de ouder die
+          het account heeft aangemaakt. Het kind hoeft geen eigen account aan te maken.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Gegevensopslag en beveiliging</h2>
+        <ul>
+          <li>
+            Alle gegevens worden opgeslagen in <span class="label">Firebase</span> (Google Cloud), in de regio
+            europe-west1 (België), en zijn beveiligd met Firebase Security Rules. Alleen jij kunt de gegevens van je
+            eigen accounts lezen.
+          </li>
+          <li>
+            Gegevens worden <span class="label">niet verkocht, verhuurd of gedeeld</span> met derden. Google
+            Firebase is verwerker (zie
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>);
+            voor de Switch worden speeltijdgegevens opgevraagd bij Nintendo met jouw eigen inlog.
+          </li>
+          <li>
+            Alle communicatie met de backend loopt via versleutelde verbindingen (HTTPS).
+          </li>
+          <li>
+            Gegevens worden bewaard zolang het account of apparaat bestaat en verwijderd zodra je dat in de app
+            verwijdert.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Jouw rechten</h2>
+        <ul>
+          <li>
+            <span class="label">Inzage en verwijdering</span> — je ziet alle opgeslagen schermtijd in de app. Een
+            apparaat verwijderen wist ook de minuten van dat apparaat; een gevolgd account verwijderen wist alle
+            apparaten, schermtijd en koppelingen van dat account definitief. Wil je ook je inlogaccount laten
+            verwijderen, of heb je andere vragen over je gegevens? Mail dan naar het adres hieronder.
+          </li>
+          <li>
+            <span class="label">Gebruikstoegang (Android)</span> — in te trekken via Instellingen → Apps →
+            Speciale app-toegang → Gebruikstoegang.
+          </li>
+          <li>
+            <span class="label">Schermtijd (iPhone)</span> — in te trekken via Instellingen → Schermtijd →
+            Apps met toegang tot Schermtijd.
+          </li>
+          <li>
+            <span class="label">Nintendo</span> — verwijder de Switch in de app om de koppeling met je
+            Nintendo-account op te heffen.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Contact</h2>
+        <p>Vragen over dit privacybeleid of over je gegevens?</p>
+        <p class="contact-mail"><a href="mailto:mjwdoek@gmail.com">mjwdoek@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= EN ================= -->
+  <main data-lang="en">
+
+    <p class="intro">
+      Schermtijd Multi is an app for parents. It shows your child's total screen time per day, added up across several
+      devices (Android tablet, iPhone and Nintendo Switch). To do so, the app stores a limited amount of data. In this
+      policy we explain which data that is, how we use it and how we secure it.
+    </p>
+
+    <section>
+      <div class="section-inner">
+        <h2>What data do we collect?</h2>
+        <ul>
+          <li>
+            <span class="label">Your sign-in details</span> — your e-mail address (and, when signing in with Google or
+            Apple, the details that service passes on, such as your name). Sign-in runs through Firebase
+            Authentication; we never see your password.
+          </li>
+          <li>
+            <span class="label">Followed accounts</span> — for each child you follow: a name, an e-mail address for
+            identification, the daily limit and the time zone.
+          </li>
+          <li>
+            <span class="label">Linked devices</span> — device type (tablet, iPhone, Switch), the name you give the
+            device, its status and when it last reported.
+          </li>
+          <li>
+            <span class="label">Screen time</span> — per day, the number of minutes per device and the total.
+            <strong>No app names, websites, messages or other content</strong> are stored.
+          </li>
+          <li>
+            <span class="label">Android tablet</span> — with the <em>Usage access</em> permission, the app reads on the
+            device itself how long the screen was in use. Only the total number of minutes is sent; which apps were
+            used stays on the device.
+          </li>
+          <li>
+            <span class="label">iPhone</span> — the app uses Apple's Screen Time features (Family Controls). Apple only
+            reports when a certain amount of screen time has been reached; the app derives the number of minutes from
+            that. We get no insight into apps or activity on the iPhone.
+          </li>
+          <li>
+            <span class="label">Nintendo Switch</span> — you sign in yourself on Nintendo's sign-in page. We only keep
+            the session key Nintendo issues afterwards, to fetch the Switch's daily play time through Nintendo's
+            parental controls service. We never see your Nintendo password. The session key is kept on the server only
+            and is deleted once no Switch is linked to it any more.
+          </li>
+          <li>
+            <span class="label">Pairing codes</span> — to link a device, the app creates a 6-character code that is
+            valid for 15 minutes. The device then gets its own secret, which we only store hashed.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>How do we use your data?</h2>
+        <ul>
+          <li>Sign-in and account management</li>
+          <li>Collecting and adding up the screen time of the linked devices</li>
+          <li>Showing the daily total and progress against the daily limit</li>
+        </ul>
+        <p style="margin-top: 12px;">
+          Your data is used solely for the operation of the app. The app contains <strong>no ads and no analytics or
+          tracking services</strong>, and no profiling or automated decision-making takes place.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Children</h2>
+        <p>
+          The app is intended for parents and carers. The data concerns a child's screen use, but it is only recorded
+          on devices the parent links themselves, and is only visible to the parent who created the account. The
+          child does not need to create an account of their own.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Data storage and security</h2>
+        <ul>
+          <li>
+            All data is stored in <span class="label">Firebase</span> (Google Cloud), in the europe-west1 region
+            (Belgium), and secured with Firebase Security Rules. Only you can read the data of your own accounts.
+          </li>
+          <li>
+            Data is <span class="label">not sold, rented or shared</span> with third parties. Google Firebase acts as
+            processor (see
+            <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a>);
+            for the Switch, play-time data is requested from Nintendo using your own sign-in.
+          </li>
+          <li>
+            All communication with the backend uses encrypted connections (HTTPS).
+          </li>
+          <li>
+            Data is kept for as long as the account or device exists, and deleted as soon as you delete it in the app.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Your rights</h2>
+        <ul>
+          <li>
+            <span class="label">Access and deletion</span> — you can see all stored screen time in the app. Deleting a
+            device also erases that device's minutes; deleting a followed account permanently erases all its devices,
+            screen time and links. Would you also like your sign-in account deleted, or do you have other questions
+            about your data? E-mail the address below.
+          </li>
+          <li>
+            <span class="label">Usage access (Android)</span> — can be revoked via Settings → Apps → Special app
+            access → Usage access.
+          </li>
+          <li>
+            <span class="label">Screen Time (iPhone)</span> — can be revoked via Settings → Screen Time → Apps with
+            Screen Time access.
+          </li>
+          <li>
+            <span class="label">Nintendo</span> — delete the Switch in the app to remove the link with your Nintendo
+            account.
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <h2>Contact</h2>
+        <p>Questions about this privacy policy or about your data?</p>
+        <p class="contact-mail"><a href="mailto:mjwdoek@gmail.com">mjwdoek@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><span data-lang="nl">&copy; 2026 Maartendoek &nbsp;·&nbsp; Schermtijd Multi &nbsp;·&nbsp; Laatst bijgewerkt: december 2026</span><span data-lang="en">&copy; 2026 Maartendoek &nbsp;·&nbsp; Schermtijd Multi &nbsp;·&nbsp; Last updated: December 2026</span></p>
+  </footer>
+
+  <script>
+    (function () {
+      var KEY = 'md-lang';
+      var buttons = document.querySelectorAll('[data-set-lang]');
+      function apply(lang) {
+        if (lang !== 'en') lang = 'nl';
+        document.documentElement.lang = lang;
+        buttons.forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === lang ? 'true' : 'false');
+        });
+        try { localStorage.setItem(KEY, lang); } catch (e) {}
+      }
+      var saved = 'nl';
+      try { saved = localStorage.getItem(KEY) || 'nl'; } catch (e) {}
+      apply(saved);
+      buttons.forEach(function (b) {
+        b.addEventListener('click', function () { apply(b.getAttribute('data-set-lang')); });
+      });
+    })();
+  </script>
+
+</body>
+</html>
