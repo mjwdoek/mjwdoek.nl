@@ -1,206 +1,78 @@
 <!DOCTYPE html>
 <html lang="nl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Schermtijd Multi — Privacybeleid</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Nunito', sans-serif;
-      font-size: 14px;
-      line-height: 1.7;
-      color: #1A1C2E;
-      background: #F4F5FA;
-    }
-
-    header {
-      background: linear-gradient(135deg, #283593 0%, #3949AB 60%, #5C6BC0 100%);
-      color: #ffffff;
-      padding: 32px 24px;
-      text-align: center;
-    }
-
-    header h1 {
-      font-size: 28px;
-      font-weight: 800;
-      letter-spacing: 0.3px;
-      margin-bottom: 4px;
-    }
-
-    header p {
-      font-size: 14px;
-      opacity: 0.9;
-    }
-
-    main {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 32px 24px 48px;
-    }
-
-    .intro {
-      margin-bottom: 32px;
-      color: #5B5F7A;
-      font-size: 14px;
-    }
-
-    section {
-      margin-bottom: 10px;
-      border-radius: 14px;
-      overflow: hidden;
-    }
-
-    section:nth-child(odd) {
-      background-color: #FFFFFF;
-    }
-
-    section:nth-child(even) {
-      background-color: #E8EAF6;
-    }
-
-    .section-inner {
-      padding: 24px 28px;
-    }
-
-    h2 {
-      font-size: 16px;
-      font-weight: 700;
-      color: #283593;
-      margin-bottom: 12px;
-      padding-bottom: 6px;
-      border-bottom: 2px solid #FFCA28;
-    }
-
-    p {
-      margin-bottom: 10px;
-    }
-
-    p:last-child {
-      margin-bottom: 0;
-    }
-
-    ul {
-      padding-left: 20px;
-      margin-top: 6px;
-    }
-
-    ul li {
-      margin-bottom: 6px;
-    }
-
-    ul li:last-child {
-      margin-bottom: 0;
-    }
-
-    .label {
-      font-weight: 600;
-      color: #1A1C2E;
-    }
-
-    a {
-      color: #3949AB;
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    footer {
-      background-color: #E8EAF6;
-      color: #5B5F7A;
-      text-align: center;
-      padding: 20px 24px;
-      font-size: 12px;
-      border-top: 1px solid #C5CAE9;
-    }
-
-    /* Taal & terug-navigatie */
-    .topbar {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 16px 24px 0;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .backlink {
-      font-size: 12px;
-      color: #5B5F7A;
-    }
-    .backlink:hover { color: #3949AB; text-decoration: none; }
-    .langbar {
-      display: inline-flex;
-      border: 1px solid #C5CAE9;
-      border-radius: 99px;
-      overflow: hidden;
-      background: #FFFFFF;
-    }
-    .langbar button {
-      font-family: 'Nunito', sans-serif;
-      font-size: 12px;
-      font-weight: 600;
-      letter-spacing: 0.06em;
-      color: #3949AB;
-      background: transparent;
-      border: 0;
-      padding: 5px 13px;
-      cursor: pointer;
-    }
-    .langbar button[aria-pressed="true"] {
-      color: #ffffff;
-      background: #3949AB;
-    }
-    [data-lang] { display: none; }
-    html[lang="nl"] [data-lang="nl"],
-    html[lang="en"] [data-lang="en"] { display: revert; }
-
-    @media (max-width: 600px) {
-      header h1 {
-        font-size: 22px;
-      }
-
-      main {
-        padding: 24px 16px 40px;
-      }
-
-      .section-inner {
-        padding: 20px 16px;
-      }
-      .topbar { padding: 14px 16px 0; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<title>Schermtijd Multi — Privacybeleid</title>
+<meta name="description" content="Privacybeleid van Schermtijd Multi: welke gegevens de app opslaat, waarvoor en hoe ze beveiligd zijn.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Hanken+Grotesk:wght@400;500;600;700&family=Caveat:wght@500;600&family=Space+Mono&display=swap" rel="stylesheet">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/site.css">
+<style>
+.legal { max-width: 760px; }
+.legal .intro { margin-bottom: 26px; }
+.legal-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 22px 24px;
+  margin-bottom: 14px;
+}
+.legal-card h2 {
+  font-size: 17px;
+  color: var(--text-strong);
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--accent-line);
+}
+.legal-card p, .legal-card li { font-size: 15px; color: var(--text-body); }
+.legal-card p + p, .legal-card ul + p { margin-top: 10px; }
+.legal-card ul { padding-left: 20px; }
+.legal-card li { margin-bottom: 8px; }
+.legal-card li:last-child { margin-bottom: 0; }
+.legal-card li::marker { color: var(--accent); }
+.legal-card .label { color: var(--text-strong); font-weight: 600; }
+.legal-card strong { color: var(--text-strong); }
+.legal-card a:hover { text-decoration: underline; }
+.legal-updated { font-family: var(--font-mono); font-size: 12px; color: var(--text-dim); margin-top: 22px; }
+@media (max-width: 520px) { .legal-card { padding: 18px 16px; } }
+</style>
 </head>
-<body>
+<body class="app-schermtijdmulti">
 
-  <div class="topbar">
-    <a class="backlink" href="/schermtijdmulti/">&larr; <span data-lang="nl">Terug naar de app</span><span data-lang="en">Back to the app</span></a>
+<header class="site-top">
+  <div class="inner">
+    <a class="wordmark" href="/"><span class="dot"></span>maartendoek<b>.nl</b></a>
     <div class="langbar" role="group" aria-label="Taal / Language">
       <button type="button" data-set-lang="nl" aria-pressed="true">NL</button>
       <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
     </div>
   </div>
+</header>
 
-  <header>
-    <h1>Schermtijd Multi</h1>
-    <p><span data-lang="nl">Privacybeleid</span><span data-lang="en">Privacy Policy</span></p>
-  </header>
+<main>
+  <section class="app-hero container">
+    <a class="back" href="/schermtijdmulti/">&larr; <span data-lang="nl">Terug naar de app</span><span data-lang="en">Back to the app</span></a>
+    <div class="layout">
+      <div class="bigicon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="var(--accent)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2.5" y="5" width="12" height="9" rx="1.5"/><rect x="16" y="8" width="5.5" height="10" rx="1.2"/><circle cx="9" cy="17.5" r="3.5"/><path d="M9 15.9v1.6l1.1.8"/>
+        </svg>
+      </div>
+      <div>
+        <h1>Schermtijd Multi</h1>
+        <div class="platform"><span data-lang="nl">Privacybeleid</span><span data-lang="en">Privacy Policy</span></div>
+      </div>
+    </div>
+  </section>
 
-  <!-- ================= NL ================= -->
-  <main data-lang="nl">
+  <section class="app-body container">
+<div class="legal" data-lang="nl">
 
     <p class="intro">
       Schermtijd Multi is een app voor ouders. Je ziet er per dag de totale schermtijd van je kind in, opgeteld over
@@ -208,8 +80,7 @@
       op. In dit beleid leggen wij uit welke gegevens dat zijn, hoe wij ze gebruiken en hoe wij ze beveiligen.
     </p>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Welke gegevens verzamelen wij?</h2>
         <ul>
           <li>
@@ -251,38 +122,32 @@
             (gehasht) bewaren.
           </li>
         </ul>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Hoe gebruiken wij je gegevens?</h2>
         <ul>
           <li>Inloggen en accountbeheer</li>
           <li>Ophalen en optellen van de schermtijd van de gekoppelde apparaten</li>
           <li>Tonen van het dagtotaal en de voortgang ten opzichte van de daglimiet</li>
         </ul>
-        <p style="margin-top: 12px;">
+        <p>
           Je gegevens worden uitsluitend gebruikt voor de werking van de app. De app bevat <strong>geen advertenties,
           geen analyse- of trackingdiensten</strong>, en er vindt geen profilering of geautomatiseerde besluitvorming
           plaats.
         </p>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Kinderen</h2>
         <p>
           De app is bedoeld voor ouders en verzorgers. De gegevens gaan over het schermgebruik van een kind, maar
           worden alleen vastgelegd op apparaten die de ouder zelf koppelt, en zijn alleen zichtbaar voor de ouder die
           het account heeft aangemaakt. Het kind hoeft geen eigen account aan te maken.
         </p>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Gegevensopslag en beveiliging</h2>
         <ul>
           <li>
@@ -304,11 +169,9 @@
             verwijdert.
           </li>
         </ul>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Jouw rechten</h2>
         <ul>
           <li>
@@ -330,20 +193,16 @@
             Nintendo-account op te heffen.
           </li>
         </ul>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Contact</h2>
         <p>Vragen over dit privacybeleid of over je gegevens?</p>
         <p class="contact-mail"><a href="mailto:mjwdoek@gmail.com">mjwdoek@gmail.com</a></p>
-      </div>
     </section>
-  </main>
+  </div>
 
-  <!-- ================= EN ================= -->
-  <main data-lang="en">
+<div class="legal" data-lang="en">
 
     <p class="intro">
       Schermtijd Multi is an app for parents. It shows your child's total screen time per day, added up across several
@@ -351,8 +210,7 @@
       policy we explain which data that is, how we use it and how we secure it.
     </p>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>What data do we collect?</h2>
         <ul>
           <li>
@@ -393,37 +251,31 @@
             valid for 15 minutes. The device then gets its own secret, which we only store hashed.
           </li>
         </ul>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>How do we use your data?</h2>
         <ul>
           <li>Sign-in and account management</li>
           <li>Collecting and adding up the screen time of the linked devices</li>
           <li>Showing the daily total and progress against the daily limit</li>
         </ul>
-        <p style="margin-top: 12px;">
+        <p>
           Your data is used solely for the operation of the app. The app contains <strong>no ads and no analytics or
           tracking services</strong>, and no profiling or automated decision-making takes place.
         </p>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Children</h2>
         <p>
           The app is intended for parents and carers. The data concerns a child's screen use, but it is only recorded
           on devices the parent links themselves, and is only visible to the parent who created the account. The
           child does not need to create an account of their own.
         </p>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Data storage and security</h2>
         <ul>
           <li>
@@ -443,11 +295,9 @@
             Data is kept for as long as the account or device exists, and deleted as soon as you delete it in the app.
           </li>
         </ul>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Your rights</h2>
         <ul>
           <li>
@@ -469,42 +319,26 @@
             account.
           </li>
         </ul>
-      </div>
     </section>
 
-    <section>
-      <div class="section-inner">
+    <section class="legal-card">
         <h2>Contact</h2>
         <p>Questions about this privacy policy or about your data?</p>
         <p class="contact-mail"><a href="mailto:mjwdoek@gmail.com">mjwdoek@gmail.com</a></p>
-      </div>
     </section>
-  </main>
+  </div>
 
-  <footer>
-    <p><span data-lang="nl">&copy; 2026 Maartendoek &nbsp;·&nbsp; Schermtijd Multi &nbsp;·&nbsp; Laatst bijgewerkt: december 2026</span><span data-lang="en">&copy; 2026 Maartendoek &nbsp;·&nbsp; Schermtijd Multi &nbsp;·&nbsp; Last updated: December 2026</span></p>
-  </footer>
+    <p class="legal-updated"><span data-lang="nl">Laatst bijgewerkt: december 2026</span><span data-lang="en">Last updated: December 2026</span></p>
+  </section>
+</main>
 
-  <script>
-    (function () {
-      var KEY = 'md-lang';
-      var buttons = document.querySelectorAll('[data-set-lang]');
-      function apply(lang) {
-        if (lang !== 'en') lang = 'nl';
-        document.documentElement.lang = lang;
-        buttons.forEach(function (b) {
-          b.setAttribute('aria-pressed', b.getAttribute('data-set-lang') === lang ? 'true' : 'false');
-        });
-        try { localStorage.setItem(KEY, lang); } catch (e) {}
-      }
-      var saved = 'nl';
-      try { saved = localStorage.getItem(KEY) || 'nl'; } catch (e) {}
-      apply(saved);
-      buttons.forEach(function (b) {
-        b.addEventListener('click', function () { apply(b.getAttribute('data-set-lang')); });
-      });
-    })();
-  </script>
+<footer class="site-foot">
+  <div class="inner">
+    <span class="mono">© 2026 Maarten Doek</span>
+    <span><a href="/">maartendoek.nl</a></span>
+  </div>
+</footer>
 
+<script src="/assets/site.js"></script>
 </body>
 </html>
