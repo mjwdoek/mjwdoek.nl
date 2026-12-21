@@ -61,6 +61,13 @@ door naar `/map/`. Behouden paden:
 - **Privacy/voorwaarden**: elke app behoudt zijn **eigen stijl**, passend bij
   de app zelf. Alleen een NL/EN-taalknop en een terug-link zijn toegevoegd.
 
+## Cache van site.css
+
+GitHub Pages laat browsers `site.css` 10 minuten cachen. Daarom linken alle
+pagina's naar `/assets/site.css?v=JJJJMMDD`. Verhoog die datum in **alle**
+pagina's bij elke wijziging in `site.css`, anders zien bezoekers nieuwe HTML
+met oude CSS (bijv. een te groot app-icoon op mobiel).
+
 ## Tweetaligheid
 
 Elke pagina bevat NL- en EN-content inline; een taalknop rechtsboven wisselt
