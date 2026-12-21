@@ -188,6 +188,15 @@ html[lang="en"] .hero h1 .script[data-lang="en"] { display: block; }
   margin-bottom: 18px;
 }
 .appcard .icon svg { width: 28px; height: 28px; display: block; }
+.appcard .icon.is-image,
+.app-hero .bigicon.is-image {
+  background: none;
+  border: 0;
+  overflow: hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,.35);
+}
+.appcard .icon.is-image img,
+.app-hero .bigicon.is-image img { width: 100%; height: 100%; display: block; object-fit: cover; }
 .appcard h3 {
   font-family: var(--font-display);
   font-weight: 400;
