@@ -31,7 +31,7 @@ taalknop rechtsboven.
 /trainingsbuddy/privacy/       Privacybeleid (eigen stijl)
 /trainingsbuddy/voorwaarden/   Gebruiksvoorwaarden (eigen stijl)
 /schermtijdmulti/             App-landing — Schermtijd Multi
-/schermtijdmulti/privacy/     Privacybeleid (eigen stijl)
+/schermtijdmulti/privacy/     Privacybeleid (site-layout, zoals de app-landing)
 /homepage/                     Redirect naar / (oude Google Sites-URL)
 /404.html                      Nette 404
 /assets/site.css               Gedeeld ontwerp voor hub + app-landingen
