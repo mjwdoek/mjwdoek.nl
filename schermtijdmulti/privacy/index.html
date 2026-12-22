@@ -122,6 +122,12 @@
             die 15 minuten geldig is. Het apparaat krijgt daarna een eigen geheim, dat wij alleen versleuteld
             (gehasht) bewaren.
           </li>
+          <li>
+            <span class="label">Gezin</span> — nodig je een andere ouder uit, dan maakt de app een uitnodigingscode
+            die 24 uur geldig is. Van elke ouder in het gezin bewaren wij de naam of het e-mailadres van het
+            inlogaccount, zodat jullie elkaar in de app herkennen. Verlaat een ouder het
+            gezin, dan ziet die de gegevens niet meer; de kinderen en hun gegevens blijven bij de andere ouder.
+          </li>
         </ul>
     </section>
 
@@ -144,7 +150,8 @@
         <p>
           De app is bedoeld voor ouders en verzorgers. De gegevens gaan over het schermgebruik van een kind, maar
           worden alleen vastgelegd op apparaten die de ouder zelf koppelt, en zijn alleen zichtbaar voor de ouder die
-          het account heeft aangemaakt. Het kind hoeft geen eigen account aan te maken.
+          het account heeft aangemaakt en voor andere ouders die met een uitnodigingscode aan het gezin zijn
+          toegevoegd. Het kind hoeft geen eigen account aan te maken.
         </p>
     </section>
 
@@ -153,8 +160,8 @@
         <ul>
           <li>
             Alle gegevens worden opgeslagen in <span class="label">Firebase</span> (Google Cloud), in de regio
-            europe-west1 (België), en zijn beveiligd met Firebase Security Rules. Alleen jij kunt de gegevens van je
-            eigen accounts lezen.
+            europe-west1 (België), en zijn beveiligd met Firebase Security Rules. Alleen jij en de
+            ouders in je gezin kunnen de gegevens van jullie accounts lezen.
           </li>
           <li>
             Gegevens worden <span class="label">niet verkocht, verhuurd of gedeeld</span> met derden. Google
@@ -252,6 +259,12 @@
             <span class="label">Pairing codes</span> — to link a device, the app creates a 6-character code that is
             valid for 15 minutes. The device then gets its own secret, which we only store hashed.
           </li>
+          <li>
+            <span class="label">Family</span> — when you invite another parent, the app creates an invitation code
+            that is valid for 24 hours. For each parent in the family we store the name or e-mail address of their
+            sign-in account, so you can recognise each other in the app. A parent who leaves the family can no
+            longer see the data; the children and their data stay with the other parent.
+          </li>
         </ul>
     </section>
 
@@ -272,8 +285,8 @@
         <h2>Children</h2>
         <p>
           The app is intended for parents and carers. The data concerns a child's screen use, but it is only recorded
-          on devices the parent links themselves, and is only visible to the parent who created the account. The
-          child does not need to create an account of their own.
+          on devices the parent links themselves, and is only visible to the parent who created the account and
+          to other parents added to the family with an invitation code. The child does not need to create an account of their own.
         </p>
     </section>
 
@@ -282,7 +295,8 @@
         <ul>
           <li>
             All data is stored in <span class="label">Firebase</span> (Google Cloud), in the europe-west1 region
-            (Belgium), and secured with Firebase Security Rules. Only you can read the data of your own accounts.
+            (Belgium), and secured with Firebase Security Rules. Only you and
+            the parents in your family can read the data of your accounts.
           </li>
           <li>
             Data is <span class="label">not sold, rented or shared</span> with third parties. Google Firebase acts as
