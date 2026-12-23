@@ -13,6 +13,41 @@
 <link rel="icon" href="/favicon.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/site.css?v=20261221">
+<style>
+.film { margin: 34px 0; max-width: 820px; }
+.film .section-title { margin-bottom: 14px; }
+.film-frame {
+  position: relative;
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.film-frame img, .film-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; display: block; object-fit: cover; }
+.film-frame .play {
+  position: absolute;
+  left: 50%; bottom: 5%;
+  transform: translateX(-50%);
+  width: 64px; height: 64px;
+  border-radius: 50%;
+  display: grid; place-items: center;
+  color: var(--accent-ink);
+  background: var(--accent);
+  box-shadow: 0 8px 26px rgba(0,0,0,.4);
+  transition: filter .15s ease;
+}
+.film-frame .play svg { width: 28px; height: 28px; margin-left: 3px; }
+a.film-frame:hover .play { filter: brightness(1.1); }
+a.film-frame:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.film-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.film-note { margin-top: 10px; font-size: 13px; color: var(--text-dim); }
+@media (max-width: 520px) {
+  .film-frame .play { width: 44px; height: 44px; bottom: 4%; }
+  .film-frame .play svg { width: 20px; height: 20px; }
+}
+</style>
 </head>
 <body class="app-schermtijdmulti">
 
@@ -43,6 +78,16 @@
       <span data-lang="nl">Hoeveel schermtijd had je kind vandaag, echt in totaal? Schermtijd Multi telt de tijd op de tablet, de smartphone en de gameconsole bij elkaar op en laat in één oogopslag zien hoe het staat ten opzichte van de daglimiet.</span>
       <span data-lang="en">How much screen time did your child really have today, in total? Schermtijd Multi adds up the time on the tablet, the smartphone and the game console and shows at a glance how it compares to the daily limit.</span>
     </p>
+
+    <div class="film">
+      <h2 class="section-title"><span data-lang="nl">Bekijk de uitleg</span><span data-lang="en">Watch the introduction</span></h2>
+      <a class="film-frame" id="film" href="https://youtu.be/-iqZQdgAe10" target="_blank" rel="noopener" data-video="-iqZQdgAe10">
+        <img src="/assets/schermtijdmulti-film.jpg" alt="" width="1280" height="720">
+        <span class="play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg></span>
+        <span class="film-label"><span data-lang="nl">Speel de film over Schermtijd Multi af</span><span data-lang="en">Play the Schermtijd Multi film</span></span>
+      </a>
+      <p class="film-note"><span data-lang="nl">De film komt van YouTube en wordt pas geladen als je op afspelen klikt.</span><span data-lang="en">The film is in Dutch. It comes from YouTube and only loads when you press play.</span></p>
+    </div>
 
     <div class="feature-grid">
       <div class="feature">
@@ -89,5 +134,23 @@
 </footer>
 
 <script src="/assets/site.js"></script>
+<script>
+/* Laadt de YouTube-speler pas na een klik; zonder JavaScript opent de link YouTube. */
+document.getElementById('film').addEventListener('click', function (e) {
+  if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  var frame = document.createElement('div');
+  frame.className = 'film-frame';
+  var player = document.createElement('iframe');
+  player.src = 'https://www.youtube-nocookie.com/embed/' + this.dataset.video + '?autoplay=1&rel=0&playsinline=1';
+  player.title = 'Schermtijd Multi';
+  player.allow = 'autoplay; encrypted-media; fullscreen; picture-in-picture';
+  player.allowFullscreen = true;
+  player.referrerPolicy = 'strict-origin-when-cross-origin';
+  frame.appendChild(player);
+  this.replaceWith(frame);
+  player.focus();
+});
+</script>
 </body>
 </html>
