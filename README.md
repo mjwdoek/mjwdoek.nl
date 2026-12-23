@@ -52,6 +52,7 @@ door naar `/map/`. Behouden paden:
 - `/ff-soundboard/privacy`
 - `/aanm-de-podcast`, `/gardenalerts`, `/ff-soundboard`
 - `/homepage` (redirect naar `/`)
+- `/schermtijdmulti/privacy/#account-verwijderen` (staat als link voor accountverwijdering in Play Console)
 
 ## Ontwerp
 

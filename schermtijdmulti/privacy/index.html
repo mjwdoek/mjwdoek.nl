@@ -32,7 +32,11 @@
 }
 .legal-card p, .legal-card li { font-size: 15px; color: var(--text-body); }
 .legal-card p + p, .legal-card ul + p { margin-top: 10px; }
-.legal-card ul { padding-left: 20px; }
+.legal-card ul, .legal-card ol { padding-left: 20px; }
+.legal-card h3 { font-size: 15px; color: var(--text-strong); margin: 18px 0 6px; }
+.legal-card ol + p { margin-top: 10px; }
+.legal-card.is-highlight { border-color: var(--accent); scroll-margin-top: 80px; }
+.legal-card.is-highlight p a { color: var(--accent); }
 .legal-card li { margin-bottom: 8px; }
 .legal-card li:last-child { margin-bottom: 0; }
 .legal-card li::marker { color: var(--accent); }
@@ -68,13 +72,99 @@
   </section>
 
   <section class="app-body container">
-<div class="legal" data-lang="nl">
+<div class="legal">
 
-    <p class="intro">
+    <p class="intro" data-lang="nl">
       Schermtijd Multi is een app voor ouders. Je ziet er per dag de totale schermtijd van je kind in, opgeteld over
       meerdere apparaten (tablet, smartphone en gameconsole). Daarvoor slaat de app een beperkt aantal gegevens
       op. In dit beleid leggen wij uit welke gegevens dat zijn, hoe wij ze gebruiken en hoe wij ze beveiligen.
     </p>
+
+    <p class="intro" data-lang="en">
+      Schermtijd Multi is an app for parents. It shows your child's total screen time per day, added up across several
+      devices (tablet, smartphone and game console). To do so, the app stores a limited amount of data. In this
+      policy we explain which data that is, how we use it and how we secure it.
+    </p>
+
+    <section class="legal-card is-highlight" id="account-verwijderen">
+      <div data-lang="nl">
+        <h2>Je account verwijderen</h2>
+        <p>Je kunt je account voor Schermtijd Multi op elk moment laten verwijderen, met of zonder de app.</p>
+        <h3>In de app</h3>
+        <ol>
+          <li>Staat vergrendelen aan? Zet dat eerst uit bij je kind, zodat de apparaten van het slot gaan.</li>
+          <li>Open het menu rechtsboven in het overzicht en kies <strong>Inlogaccount verwijderen</strong>.</li>
+          <li>Bevestig je keuze met je wachtwoord, of door nog één keer in te loggen met Google of Apple.</li>
+        </ol>
+        <p>Je account en gegevens zijn dan meteen gewist.</p>
+        <h3>Zonder de app</h3>
+        <p>
+          Heb je de app niet meer? Mail dan naar
+          <a href="mailto:mjwdoek@gmail.com?subject=Schermtijd%20Multi%3A%20account%20verwijderen">mjwdoek@gmail.com</a> met als onderwerp
+          &ldquo;Schermtijd Multi: account verwijderen&rdquo;. Stuur de mail vanaf het e-mailadres waarmee je inlogt,
+          zodat wij weten dat het jouw account is. Lukt dat niet, bijvoorbeeld omdat je bij het inloggen met Apple je
+          e-mailadres hebt verborgen, zet dat er dan bij. Wij verwijderen je account binnen 30 dagen en laten het je
+          weten.
+        </p>
+        <h3>Wat wordt er gewist?</h3>
+        <ul>
+          <li>Je inlogaccount, met je e-mailadres en naam.</li>
+          <li>
+            Alle kinderen die alleen jij volgt, met hun daglimiet, gekoppelde apparaten, gemeten schermtijd,
+            spaartijd en aanvragen voor meer tijd.
+          </li>
+          <li>De koppeling met je console-account en de gegevens voor pushmeldingen op je eigen toestel.</li>
+        </ul>
+        <h3>Wat blijft staan?</h3>
+        <p>
+          Deel je kinderen met een andere ouder in je gezin, dan blijven die kinderen en hun gegevens bij die ouder.
+          Jij kunt er niet meer bij. De teller tegen het raden van codes verdwijnt binnen twee uur; verder bewaren wij
+          niets van je account. Verwijderen is definitief en kan niet
+          ongedaan worden gemaakt.
+        </p>
+      </div>
+      <div data-lang="en">
+        <h2>Deleting your account</h2>
+        <p>You can have your Schermtijd Multi account deleted at any time, with or without the app.</p>
+        <h3>In the app</h3>
+        <ol>
+          <li>Is locking switched on? Switch it off for your child first, so the devices are unlocked.</li>
+          <li>
+            Open the menu at the top right of the overview and choose <strong>Inlogaccount verwijderen</strong>
+            (delete sign-in account).
+          </li>
+          <li>Confirm with your password, or by signing in once more with Google or Apple.</li>
+        </ol>
+        <p>Your account and data are then erased immediately.</p>
+        <h3>Without the app</h3>
+        <p>
+          No longer have the app? E-mail
+          <a href="mailto:mjwdoek@gmail.com?subject=Schermtijd%20Multi%3A%20delete%20account">mjwdoek@gmail.com</a> with the subject
+          &ldquo;Schermtijd Multi: delete account&rdquo;. Send it from the e-mail address you sign in with, so we know
+          the account is yours. If you can't, for example because you hid your e-mail address when signing in with
+          Apple, mention that in your message. We will delete your account within 30 days and let you know.
+        </p>
+        <h3>What is deleted?</h3>
+        <ul>
+          <li>Your sign-in account, including your e-mail address and name.</li>
+          <li>
+            All children only you follow, with their daily limit, linked devices, measured screen time, saved-up time
+            and requests for more time.
+          </li>
+          <li>The link with your console account and the data for push notifications on your own device.</li>
+        </ul>
+        <h3>What is kept?</h3>
+        <p>
+          If you share children with another parent in your family, those children and their data stay with that
+          parent. You will no longer have access. The counter that stops code guessing is gone within two hours; we keep
+          nothing else from your account. Deletion is permanent and
+          cannot be undone.
+        </p>
+      </div>
+    </section>
+</div>
+
+<div class="legal" data-lang="nl">
 
     <section class="legal-card">
         <h2>Welke gegevens verzamelen wij?</h2>
@@ -186,8 +276,9 @@
           <li>
             <span class="label">Inzage en verwijdering</span> — je ziet alle opgeslagen schermtijd in de app. Een
             apparaat verwijderen wist ook de minuten van dat apparaat; een gevolgd account verwijderen wist alle
-            apparaten, schermtijd en koppelingen van dat account definitief. Wil je ook je inlogaccount laten
-            verwijderen, of heb je andere vragen over je gegevens? Mail dan naar het adres hieronder.
+            apparaten, schermtijd en koppelingen van dat account definitief. Je hele
+            account verwijderen kan ook: zie <a href="#account-verwijderen">Je account verwijderen</a>. Andere vragen
+            over je gegevens? Mail dan naar het adres hieronder.
           </li>
           <li>
             <span class="label">Gebruikstoegang (tablet)</span> — in te trekken via Instellingen → Apps →
@@ -212,12 +303,6 @@
   </div>
 
 <div class="legal" data-lang="en">
-
-    <p class="intro">
-      Schermtijd Multi is an app for parents. It shows your child's total screen time per day, added up across several
-      devices (tablet, smartphone and game console). To do so, the app stores a limited amount of data. In this
-      policy we explain which data that is, how we use it and how we secure it.
-    </p>
 
     <section class="legal-card">
         <h2>What data do we collect?</h2>
@@ -326,8 +411,9 @@
           <li>
             <span class="label">Access and deletion</span> — you can see all stored screen time in the app. Deleting a
             device also erases that device's minutes; deleting a followed account permanently erases all its devices,
-            screen time and links. Would you also like your sign-in account deleted, or do you have other questions
-            about your data? E-mail the address below.
+            screen time and links. You can also delete your entire account: see
+            <a href="#account-verwijderen">Deleting your account</a>. Other questions about your data? E-mail the
+            address below.
           </li>
           <li>
             <span class="label">Usage access (tablet)</span> — can be revoked via Settings → Apps → Special app
