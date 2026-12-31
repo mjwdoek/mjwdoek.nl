@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <title>Aan'm Wrapped 2026</title>
-<meta name="description" content="Het jaar van Aan'm de podcast in 25 slides: afleveringen, gasten, Fortuna en de fanatiekste luisteraars.">
+<meta name="description" content="Het jaar van Aan'm de podcast in 26 slides: afleveringen, gasten, Fortuna en de fanatiekste luisteraars.">
 <meta name="robots" content="noindex">
 <meta property="og:title" content="Aan'm Wrapped 2026">
-<meta property="og:description" content="Het jaar van Aan'm de podcast in 25 slides: afleveringen, gasten, Fortuna en de fanatiekste luisteraars.">
+<meta property="og:description" content="Het jaar van Aan'm de podcast in 26 slides: afleveringen, gasten, Fortuna en de fanatiekste luisteraars.">
 <meta property="og:image" content="https://maartendoek.nl/assets/icons/aanm-de-podcast.png">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <meta name="viewport" content="width=device-width,initial-scale=1">
@@ -65,6 +65,9 @@ ol,ul{list-style:none;padding:0;display:grid;gap:1.3cqh}
 .som h3{font-size:clamp(13px,3.4cqw,17px);font-weight:500;margin-bottom:.5cqh}
 .som p{font-weight:700;font-size:clamp(14px,min(4.1cqw,2.5cqh),21px);line-height:1.32}
 .som .n{font:400 min(10cqw,6cqh)/1.05 Anton,Impact,sans-serif}
+.spo{display:flex;flex-wrap:wrap;gap:7px;margin-block:auto}
+.spo>*{display:flex;align-items:center;min-height:44px;padding:6px 16px;border-radius:99px;background:var(--i);color:var(--b);font-weight:700;font-size:clamp(15px,min(4.4cqw,2.7cqh),22px);line-height:1.15;text-decoration:none}
+.spo a::after{content:'↗';margin-left:7px;color:inherit;opacity:.6}
 .deel{align-self:center;background:#fbf6e9;color:#0a0d0a;border-radius:99px;padding:0 34px;min-height:52px;font-weight:700;font-size:18px}
 #top{position:fixed;z-index:3;top:max(12px,env(safe-area-inset-top));left:50%;translate:-50% 0;width:calc(min(100vw,58dvh) - 28px);display:flex;gap:3px;pointer-events:none}
 #top i{flex:1;height:3px;border-radius:3px;background:#fff;opacity:.35;box-shadow:0 0 2px #0008}#top i.d{opacity:1}
@@ -94,6 +97,19 @@ const actief=[['Danny H.',76],['Sjeng S.',34],['JorijnFM L.',33],['Sue D.',29],[
 const gast=[['Joris Mathijsen',23],['Jorrit Smeets',13,'Stond klaar voor nr 38, maar moest afzeggen'],['Mohamed Ihattaren',12],['De Knöppele',8],['Mikey Remunj',8]];
 const muziek=[['Limburg',20,'Rowwen Hèze'],['Sjaele wiekser',10,'Bigbenny, zelf te gast in nr 24'],['Welkom in Limburg',8,'De Schintaler'],['Master of Puppets',5,'Metallica']];
 const goals=[['Anthony Descotte',7],['Lequincio Zeefuik',4],['Mohamed Ihattaren',4],['Philip Brittijn',2],["Shiloh 't Zand",2]];
+
+// Sponsors uit de app (Meer > Sponsoren), zelfde volgorde: [naam, link]
+const sponsors=[
+['Alfa Brouwerij','https://alfabier.nl'],
+['Frank &amp; Anouk (De Oude God)','https://www.instagram.com/frank.et.anouk'],
+['Roso Financiele Diensten','https://rosofd.nl'],
+['Bie Sjoef, Spaubeek','https://www.facebook.com/p/Bie-Sjoef-100066270055131/'],
+['EPM B.V.','https://epm.nl'],
+['De Heer Service','https://deheerservice.nl'],
+['Vergoossen Web Engineering','https://vergoossen.nl'],
+['Fysiotherapie Midden Limburg','https://fysioml.nl'],
+['Ergotherapie Compleet','https://ergocompleet.nl']
+];
 
 const rows=(a,e='')=>{const m=a[0][1];return '<ol>'+a.map(([n,v,s],k)=>`<li class="r"><span>${n}</span><b>${v}${e}</b>${s?`<small>${s}</small>`:''}<i style="--p:${v/m*100}%;--n:${k}"></i></li>`).join('')+'</ol>'};
 const bars=(a,hit)=>{const m=Math.max(...a);return '<div class="bars">'+a.map((v,k)=>`<i class="${hit(v,k)?'t':''}" style="--p:${v/m*100}%;--n:${k}"></i>`).join('')+'</div>'};
@@ -130,7 +146,8 @@ const S=[
 [goud,zwart,rood,[rood,goud,zwart,goud],'-70cqw','-38cqh',`<div class="end plate"><p>Raimond V. had het</p>${num(4)}<h2>keer precies goed</h2><p>En sloeg in de eerste helft van het Eredivisieseizoen 2026-⁠2027 geen enkele wedstrijd over. Kai A. volgt met 3.</p><p>Jullie deden 770 voorspellingen, en van de gespeelde duels klopte 7% exact. De 0-0 tegen PEC zag geen van de 40 deelnemers aankomen.</p></div><p class="bron">Bron: app-data</p>`],
 [rood,creme,goud,[],'0','0',`<h2>Rick J. heeft er weinig vertrouwen in</h2><p>Elf voorspellingen, elf keer een pak slaag voor Fortuna. Eerste helft van het Eredivisieseizoen 2026-⁠2027.</p><ul class="uit" style="margin-block:auto"><li><strong>20-0</strong><p>PSV uit. Het werd 2-2.</p></li><li><strong>1-17</strong><p>Twente thuis. Het werd 1-1.</p></li><li><strong>16-2</strong><p>Willem II uit. Fortuna won met 1-0.</p></li><li><strong>11-16</strong><p>Cambuur thuis. Fortuna won met 3-1.</p></li></ul><p>Tegenpool <b>Luc F.</b> voorspelde 13 keer, en 13 keer was het winst voor Fortuna.</p><p class="bron">Bron: app-data</p>`],
 [zwart,creme,oranje,[],'0','0',`<h2>Jullie nummer 1 is Limburg</h2><p>Meeste likes in de hitlijst.</p><div style="margin-block:auto">${rows(muziek)}</div><p>Rowwen Hèze staat ook met "November" in de top. Topgenre van 2026: Limburgs, met een vleugje metal.</p><p class="bron">Bron: app-data</p>`],
-[lime,zwart,lime,[groen,lime,goud,lime],'-25cqw','48cqh',`<h2>Aan'm Wrapped 2026</h2><div class="som" style="margin-block:auto"><div><h3>Topluisteraars (app)</h3><p>1 Jos H.<br>2 Roy M.<br>3 Christof J.<br>4 Rob P.<br>5 Guido D.</p></div><div><h3>Gewenste gasten</h3><p>1 Mathijsen<br>2 Smeets<br>3 Ihattaren<br>4 De Knöppele<br>5 Remunj</p></div><div><h3>Uren op Spotify</h3><div class="n">3.200</div></div><div><h3>Fortuna, 1e helft 2026-⁠2027</h3><div class="n">7e plek</div></div><div><h3>Topscorer</h3><div class="n">Descotte</div></div><div><h3>Topgenre</h3><div class="n">Limburgs</div></div></div><button class="deel" id="deel">Delen</button><p class="sm" style="text-align:center;background:var(--b);align-self:center;padding:4px 12px;border-radius:99px" id="dm" aria-live="polite">Bedankt voor het luisteren. Tot in 2027!</p><p class="bron pil"><span>Bron: app-data en Spotify</span></p>`]
+[lime,zwart,lime,[groen,lime,goud,lime],'-25cqw','48cqh',`<h2>Aan'm Wrapped 2026</h2><div class="som" style="margin-block:auto"><div><h3>Topluisteraars (app)</h3><p>1 Jos H.<br>2 Roy M.<br>3 Christof J.<br>4 Rob P.<br>5 Guido D.</p></div><div><h3>Gewenste gasten</h3><p>1 Mathijsen<br>2 Smeets<br>3 Ihattaren<br>4 De Knöppele<br>5 Remunj</p></div><div><h3>Uren op Spotify</h3><div class="n">3.200</div></div><div><h3>Fortuna, 1e helft 2026-⁠2027</h3><div class="n">7e plek</div></div><div><h3>Topscorer</h3><div class="n">Descotte</div></div><div><h3>Topgenre</h3><div class="n">Limburgs</div></div></div><button class="deel" id="deel">Delen</button><p class="sm" style="text-align:center;background:var(--b);align-self:center;padding:4px 12px;border-radius:99px" id="dm" aria-live="polite">Bedankt voor het luisteren. Tot in 2027!</p><p class="bron pil"><span>Bron: app-data en Spotify</span></p>`],
+[groen,creme,goud,[],'0','0',`<h2>Sponsors, bedankt!</h2><p>Zij maakten 2026 mede mogelijk. Tik op een naam voor de website.</p><div class="spo">${sponsors.map(([n,u])=>u?`<a href="${u}" target="_blank" rel="noopener">${n}</a>`:`<span>${n}</span>`).join('')}</div>`]
 ];
 const $=i=>document.getElementById(i),deck=$('deck');
 deck.innerHTML=S.map(([b,i,a,c,x,y,h],k)=>`<section class="s" style="--b:${b};--i:${i};--a:${a};--x:${x};--y:${y}" aria-label="Slide ${k+1} van ${S.length}">${c.length?`<div class="art">${art(k<2?k+1:k===2?25:k,c)}</div>`:''}<div class="in">${h}</div></section>`).join('');
@@ -139,16 +156,17 @@ $('top').innerHTML=S.map(()=>'<i></i>').join('');
 const el=[...deck.children],pr=[...$('top').children],stil=matchMedia('(prefers-reduced-motion:reduce)').matches;
 let nu=-1;
 // ── Geluid: [bestand, volume]. BEGIN klinkt na Start op de eerste slide, WISSEL bij elke
-// overgang en EIND op de laatste slide. null = geen geluid.
-const BEGIN=['begin.mp3',.45],WISSEL=['wissel.mp3',.6],EIND=['eind.mp3',1];
+// overgang en EIND op de samenvatting (voorlaatste)
+// en SPONSOR op de sponsorslide (laatste). null = geen geluid.
+const BEGIN=['begin.mp3',.45],WISSEL=['wissel.mp3',.6],EIND=['eind.mp3',1],SPONSOR=['sponsors.mp3',1];
 const AC=window.AudioContext||window.webkitAudioContext,ctx=AC?new AC():null,buf={},laad={};
 let aan=true,spelend=[],beurt=0;
 // Elk nieuw geluid kapt het vorige af, zodat snel vegen niet stapelt
 const stop=()=>{beurt++;spelend.forEach(([b,v])=>{v.gain.setTargetAtTime(0,ctx.currentTime,.04);b.stop(ctx.currentTime+.25)});spelend=[]};
 const rij=async g=>{stop();const mijn=beurt;let t=0;for(const x of g.filter(Boolean)){await laad[x[0]];if(mijn!==beurt)return;if(!buf[x[0]])continue;
  const b=ctx.createBufferSource(),v=ctx.createGain();t=Math.max(t,ctx.currentTime);b.buffer=buf[x[0]];v.gain.value=x[1];b.connect(v).connect(ctx.destination);b.start(t);t+=b.buffer.duration;spelend.push([b,v])}};
-const geluid=()=>{if(!ctx)return;if(!aan||ctx.state!=='running'||!buf[WISSEL[0]])return stop();rij([WISSEL,nu===S.length-1&&EIND])};
-if(ctx){[WISSEL,BEGIN,EIND].filter(Boolean).forEach(([u])=>laad[u]=(async()=>{try{const r=await fetch(u);if(!r.ok)throw r.status;buf[u]=await ctx.decodeAudioData(await r.arrayBuffer())}catch(e){console.warn('Geluid niet geladen',u,e)}})());
+const geluid=()=>{if(!ctx)return;if(!aan||ctx.state!=='running'||!buf[WISSEL[0]])return stop();rij([WISSEL,nu===S.length-2&&EIND,nu===S.length-1&&SPONSOR])};
+if(ctx){[WISSEL,BEGIN,EIND,SPONSOR].filter(Boolean).forEach(([u])=>laad[u]=(async()=>{try{const r=await fetch(u);if(!r.ok)throw r.status;buf[u]=await ctx.decodeAudioData(await r.arrayBuffer())}catch(e){console.warn('Geluid niet geladen',u,e)}})());
  // Browsers geven geluid pas vrij na een tik, veeg of toets
  ['pointerup','touchend','click','keydown'].forEach(n=>addEventListener(n,()=>{if(ctx.state!=='running')ctx.resume().catch(()=>{})},{capture:true,passive:true}));
  document.addEventListener('visibilitychange',()=>{(document.hidden?ctx.suspend():ctx.resume()).catch(()=>{})});
