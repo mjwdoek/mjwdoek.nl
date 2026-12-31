@@ -23,6 +23,7 @@ taalknop rechtsboven.
 /aanm-de-podcast/              App-landing — Aan'm de Podcast
 /aanm-de-podcast/privacy/      Privacybeleid (eigen stijl)
 /aanm-de-podcast/voorwaarden/  Gebruiksvoorwaarden (eigen stijl)
+/aanm-de-podcast/wrapped/      Wrapped 2026 (los jaaroverzicht in slides, eigen stijl, alleen NL, noindex)
 /gardenalerts/                 App-landing — GardenAlerts
 /gardenalerts/privacy/         Privacybeleid (eigen stijl)
 /ff-soundboard/                App-landing — FF Soundboard
